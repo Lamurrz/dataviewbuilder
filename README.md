@@ -1,4 +1,4 @@
-# ArchLens — DoDAF Security Architecture Generator
+# ArchLens — DoDAF Security Data View Generator
 
 A DoDAF-inspired architecture modeling tool that ingests **user personas** and **use cases**, then automatically generates structured architectural views of the target system using the Anthropic Claude API.
 
